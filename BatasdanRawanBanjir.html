@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="BatasdanRawanBanjir_files/leaflet.css">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+    }
+    #map { 
+      height: 100vh; 
+      width: 100%; 
+    }
+    #judul-peta {
+      position: absolute;
+      top: 15px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(255, 255, 255, 0.9);
+      padding: 10px 18px;
+      border-radius: 12px;
+      font-family: 'Arial', sans-serif;
+      font-size: 18px;
+      font-weight: bold;
+      color: #2c3e50;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      z-index: 1000;
+    }
+  </style>
+</head>
+<body>
+
+<div id="judul-peta">Peta Batas Kecamatan Nagrak dan Desa Nagrak Selatan – Kawasan Rawan Banjir</div>
+<div id="map" class="leaflet-container leaflet-touch leaflet-retina leaflet-fade-anim leaflet-grab leaflet-touch-drag leaflet-touch-zoom" style="position: relative;" tabindex="0"><div class="leaflet-pane leaflet-map-pane" style="transform: translate3d(0px, 0px, 0px);"><div class="leaflet-pane leaflet-tile-pane"><div class="leaflet-layer " style="z-index: 1; opacity: 1;"><div class="leaflet-tile-container leaflet-zoom-animated" style="z-index: 18; transform: translate3d(0px, 0px, 0px) scale(1);"><img alt="" src="BatasdanRawanBanjir_files/8504_005.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(563px, 20px, 0px); opacity: 1;"><img alt="" src="BatasdanRawanBanjir_files/8505.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(563px, 276px, 0px); opacity: 1;"><img alt="" src="BatasdanRawanBanjir_files/8504_006.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(307px, 20px, 0px); opacity: 1;"><img alt="" src="BatasdanRawanBanjir_files/8504.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(819px, 20px, 0px); opacity: 1;"><img alt="" src="BatasdanRawanBanjir_files/8505_003.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(307px, 276px, 0px); opacity: 1;"><img alt="" src="BatasdanRawanBanjir_files/8505_006.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(819px, 276px, 0px); opacity: 1;"><img alt="" src="BatasdanRawanBanjir_files/8503_003.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(563px, -236px, 0px); opacity: 1;"><img alt="" src="BatasdanRawanBanjir_files/8506_006.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(563px, 532px, 0px); opacity: 1;"><img alt="" src="BatasdanRawanBanjir_files/8503_006.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(307px, -236px, 0px); opacity: 1;"><img alt="" src="BatasdanRawanBanjir_files/8503_004.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(819px, -236px, 0px); opacity: 1;"><img alt="" src="BatasdanRawanBanjir_files/8506_003.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(307px, 532px, 0px); opacity: 1;"><img alt="" src="BatasdanRawanBanjir_files/8506_002.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(819px, 532px, 0px); opacity: 1;"><img alt="" src="BatasdanRawanBanjir_files/8504_002.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(51px, 20px, 0px); opacity: 1;"><img alt="" src="BatasdanRawanBanjir_files/8504_007.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(1075px, 20px, 0px); opacity: 1;"><img alt="" src="BatasdanRawanBanjir_files/8505_002.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(51px, 276px, 0px); opacity: 1;"><img alt="" src="BatasdanRawanBanjir_files/8505_007.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(1075px, 276px, 0px); opacity: 1;"><img alt="" src="BatasdanRawanBanjir_files/8503_005.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(51px, -236px, 0px); opacity: 1;"><img alt="" src="BatasdanRawanBanjir_files/8503_002.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(1075px, -236px, 0px); opacity: 1;"><img alt="" src="BatasdanRawanBanjir_files/8506_005.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(51px, 532px, 0px); opacity: 1;"><img alt="" src="BatasdanRawanBanjir_files/8506.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(1075px, 532px, 0px); opacity: 1;"><img alt="" src="BatasdanRawanBanjir_files/8504_004.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-205px, 20px, 0px); opacity: 1;"><img alt="" src="BatasdanRawanBanjir_files/8504_003.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(1331px, 20px, 0px); opacity: 1;"><img alt="" src="BatasdanRawanBanjir_files/8505_004.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-205px, 276px, 0px); opacity: 1;"><img alt="" src="BatasdanRawanBanjir_files/8505_005.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(1331px, 276px, 0px); opacity: 1;"><img alt="" src="BatasdanRawanBanjir_files/8503_007.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-205px, -236px, 0px); opacity: 1;"><img alt="" src="BatasdanRawanBanjir_files/8503.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(1331px, -236px, 0px); opacity: 1;"><img alt="" src="BatasdanRawanBanjir_files/8506_007.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-205px, 532px, 0px); opacity: 1;"><img alt="" src="BatasdanRawanBanjir_files/8506_004.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(1331px, 532px, 0px); opacity: 1;"></div></div></div><div class="leaflet-pane leaflet-overlay-pane"><svg pointer-events="none" class="leaflet-zoom-animated" width="1782" height="877" style="transform: translate3d(-148px, -73px, 0px);" viewBox="-148 -73 1782 877"><g><path class="leaflet-interactive" stroke="#2ca25f" stroke-opacity="1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#2ca25f" d="M597 499L946 499L946 147L597 147z" aria-describedby="leaflet-tooltip-110" fill-opacity="0.2" fill-rule="evenodd"></path><path class="leaflet-interactive" stroke="#2ca25f" stroke-opacity="1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#2ca25f" fill-opacity="0.2" fill-rule="evenodd" d="M702 405L783 405L783 323L702 323z" aria-describedby="leaflet-tooltip-115"></path></g></svg></div><div class="leaflet-pane leaflet-shadow-pane"></div><div class="leaflet-pane leaflet-marker-pane"><img src="BatasdanRawanBanjir_files/4148988.png" class="leaflet-marker-icon leaflet-zoom-animated leaflet-interactive" style="margin-left: -17px; margin-top: -35px; width: 35px; height: 35px; transform: translate3d(696px, 399px, 0px); z-index: 399;" alt="Marker" tabindex="0" role="button"><img src="BatasdanRawanBanjir_files/4148988.png" class="leaflet-marker-icon leaflet-zoom-animated leaflet-interactive" style="margin-left: -17px; margin-top: -35px; width: 35px; height: 35px; transform: translate3d(783px, 440px, 0px); z-index: 440;" alt="Marker" tabindex="0" role="button" aria-describedby="leaflet-tooltip-123"><img src="BatasdanRawanBanjir_files/4148988.png" class="leaflet-marker-icon leaflet-zoom-animated leaflet-interactive" style="margin-left: -17px; margin-top: -35px; width: 35px; height: 35px; transform: translate3d(859px, 347px, 0px); z-index: 347;" alt="Marker" tabindex="0" role="button"></div><div class="leaflet-pane leaflet-tooltip-pane"></div><div class="leaflet-pane leaflet-popup-pane"></div><div class="leaflet-proxy leaflet-zoom-animated"></div></div><div class="leaflet-control-container"><div class="leaflet-top leaflet-left"><div class="leaflet-control-zoom leaflet-bar leaflet-control"><a class="leaflet-control-zoom-in" href="#" title="Zoom in" role="button" aria-label="Zoom in" aria-disabled="false"><span aria-hidden="true">+</span></a><a class="leaflet-control-zoom-out" href="#" title="Zoom out" role="button" aria-label="Zoom out" aria-disabled="false"><span aria-hidden="true">−</span></a></div></div><div class="leaflet-top leaflet-right"><div class="leaflet-control-layers leaflet-control-layers-expanded leaflet-control" aria-haspopup="true"><a class="leaflet-control-layers-toggle" href="#" title="Layers" role="button"></a><section class="leaflet-control-layers-list"><div class="leaflet-control-layers-base"><label><span><input type="radio" class="leaflet-control-layers-selector" name="leaflet-base-layers_106" checked="checked"><span> OpenStreetMap</span></span></label><label><span><input type="radio" class="leaflet-control-layers-selector" name="leaflet-base-layers_106"><span> Satellite</span></span></label></div><div class="leaflet-control-layers-separator"></div><div class="leaflet-control-layers-overlays"><label><span><input type="checkbox" class="leaflet-control-layers-selector" checked="checked"><span> Batas Kecamatan</span></span></label><label><span><input type="checkbox" class="leaflet-control-layers-selector" checked="checked"><span> Batas Desa</span></span></label><label><span><input type="checkbox" class="leaflet-control-layers-selector"><span> Polyline</span></span></label><label><span><input type="checkbox" class="leaflet-control-layers-selector" checked="checked"><span> Rawan Banjir</span></span></label></div></section></div></div><div class="leaflet-bottom leaflet-left"><div class="leaflet-control-scale leaflet-control"><div class="leaflet-control-scale-line" style="width: 53px;">500 m</div><div class="leaflet-control-scale-line" style="width: 97px;">3000 ft</div></div></div><div class="leaflet-bottom leaflet-right"><div class="leaflet-control-attribution leaflet-control"><a href="https://leafletjs.com/" title="A JavaScript library for interactive maps"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="12" height="8" viewBox="0 0 12 8" class="leaflet-attribution-flag"><path fill="#4C7BE1" d="M0 0h12v4H0z"></path><path fill="#FFD500" d="M0 4h12v3H0z"></path><path fill="#E0BC00" d="M0 7h12v1H0z"></path></svg> Leaflet</a> <span aria-hidden="true">|</span> © OpenStreetMap contributors</div></div></div></div>
+
+<script src="BatasdanRawanBanjir_files/leaflet.js"></script>
+<script>
+
+  var center = [-6.86861, 106.80250];
+  var map = L.map('map', { center: center, zoom: 14 });
+
+  // --- Base Maps ---
+  var osm = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '&copy; OpenStreetMap contributors'
+  });
+  var sat = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/' +
+    'World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+    attribution: 'Tiles © Esri'
+  });
+  osm.addTo(map);
+
+  // --- GeoJSON data ---
+  var geojson = {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type":"Feature",
+        "properties":{"name":"Batas Kecamatan Nagrak", "info":"Wilayah administratif utama Kecamatan Nagrak."},
+        "geometry":{"type":"Polygon","coordinates":[[[106.7900,-6.8800],[106.8200,-6.8800],[106.8200,-6.8500],[106.7900,-6.8500],[106.7900,-6.8800]]]}
+      },
+      {
+        "type":"Feature",
+        "properties":{"name":"Batas Desa Nagrak Selatan", "info":"Wilayah Desa Nagrak Selatan, area rawan banjir."},
+        "geometry":{"type":"Polygon","coordinates":[[[106.7990,-6.8720],[106.8060,-6.8720],[106.8060,-6.8650],[106.7990,-6.8650],[106.7990,-6.8720]]]}
+      },
+      {
+        "type":"Feature",
+        "properties":{"name":"Polyline - Jalan Utama", "info":"Jalur utama penghubung antar desa."},
+        "geometry":{"type":"LineString","coordinates":[[106.7995,-6.8715],[106.8015,-6.8690],[106.8045,-6.8665]]}
+      }
+    ]
+  };
+
+  // --- Style ---
+  function styleKecamatan(feature) {
+    return { color: "#1d70b8", weight: 2, fill: false };
+  }
+  function styleDesa(feature) {
+    return { color: "#2ca25f", weight: 2, fillOpacity: 0.2 };
+  }
+  function styleLine(feature) {
+    return { color: "#e6550d", weight: 3, dashArray: '6,4' };
+  }
+
+  // --- Interaktif (tooltip + popup) ---
+  function onEachFeature(feature, layer) {
+    // Tooltip saat hover
+    layer.bindTooltip(feature.properties.name, {
+      permanent: false,
+      direction: 'top'
+    });
+
+    // Popup interaktif HTML
+    var popupContent = `
+      <div style="font-family:Arial;line-height:1.4;">
+        <h4 style="margin:5px 0;color:#2c3e50;">${feature.properties.name}</h4>
+        <p>${feature.properties.info || "Tidak ada informasi detail."}</p>
+        <button onclick="alert('${feature.properties.name}')"
+          style="padding:6px 10px;background:#3498db;color:white;border:none;border-radius:6px;cursor:pointer;">
+          Detail
+        </button>
+      </div>
+    `;
+    layer.bindPopup(popupContent);
+
+    // Event hover highlight
+    layer.on({
+      mouseover: function(e) {
+        e.target.setStyle({ weight: 4, color: '#f39c12' });
+      },
+      mouseout: function(e) {
+        batasKecamatan.resetStyle(e.target);
+        batasDesa.resetStyle(e.target);
+      },
+      click: function(e) {
+        e.target.openPopup();
+      }
+    });
+  }
+
+  // --- Layering ---
+  var batasKecamatan = L.geoJSON(geojson, {
+    filter: f => f.properties.name.includes("Kecamatan"),
+    style: styleKecamatan,
+    onEachFeature: onEachFeature
+  });
+
+  var batasDesa = L.geoJSON(geojson, {
+    filter: f => f.properties.name.includes("Desa"),
+    style: styleDesa,
+    onEachFeature: onEachFeature
+  });
+
+  var polylineLayer = L.geoJSON(geojson, {
+    filter: f => f.geometry.type === "LineString",
+    style: styleLine,
+    onEachFeature: onEachFeature
+  });
+
+  // --- Titik rawan banjir ---
+  var rawanBanjir = L.layerGroup();
+  var titikBanjir = [
+    {name: "Rawan Banjir - Kampung Cibodas", coords: [-6.8715, 106.7985], info:"Lokasi sering tergenang saat hujan deras."},
+    {name: "Rawan Banjir - Kampung Pasir Laja", coords: [-6.8750, 106.8060], info:"Dekat area aliran air dengan drainase buruk."},
+    {name: "Rawan Banjir - Sungai Cimandiri", coords: [-6.8670, 106.8125], info:"Sisi timur sungai, risiko meluap tinggi."}
+  ];
+
+  titikBanjir.forEach(function(t){
+    var iconBanjir = L.icon({
+      iconUrl: 'https://cdn-icons-png.flaticon.com/512/4148/4148988.png',
+      iconSize: [35, 35],
+      iconAnchor: [17, 35],
+      popupAnchor: [0, -25]
+    });
+
+    var marker = L.marker(t.coords, {icon: iconBanjir})
+      .bindTooltip(t.name)
+      .bindPopup(`
+        <div style="font-family:Arial;">
+          <h4 style="margin:5px 0;color:#e74c3c;">${t.name}</h4>
+          <p>${t.info}</p>
+          <button onclick="alert('${t.name}')"
+            style="padding:6px 10px;background:#e74c3c;color:white;border:none;border-radius:6px;cursor:pointer;">
+            Laporkan
+          </button>
+        </div>
+      `)
+      .on('mouseover', function(e){ e.target.openTooltip(); })
+      .on('click', function(e){ e.target.openPopup(); });
+
+    rawanBanjir.addLayer(marker);
+  });
+
+  // --- Add to map ---
+  batasKecamatan.addTo(map);
+  batasDesa.addTo(map);
+  rawanBanjir.addTo(map);
+
+  // --- Layer control ---
+  var baseMaps = {
+    "OpenStreetMap": osm,
+    "Satellite": sat
+  };
+  var overlays = {
+    "Batas Kecamatan": batasKecamatan,
+    "Batas Desa": batasDesa,
+    "Polyline": polylineLayer,
+    "Rawan Banjir": rawanBanjir
+  };
+
+  L.control.layers(baseMaps, overlays, { collapsed: false }).addTo(map);
+  L.control.scale({ position: 'bottomleft' }).addTo(map);
+
+</script>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
